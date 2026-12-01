@@ -1,0 +1,93 @@
+/* Línea de tiempo de la coordinación, ordenada de más reciente a más antigua. */
+.fda-coordination {
+  --coord-current: #111;
+  --coord-former: #6f6f6f;
+  --coord-line: #d3d1d8;
+  color: var(--coord-former);
+  margin: 1.5rem 0 2.5rem;
+}
+
+.fda-coordination .fda-timeline {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fda-coordination .fda-timeline__stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr);
+  column-gap: 1.5rem;
+  margin: 0 0 0 0.375rem;
+  padding: 0 0 1.75rem 1.5rem;
+  border-left: 1px solid var(--coord-line);
+}
+
+.fda-coordination .fda-timeline__stage--current {
+  color: var(--coord-current);
+}
+
+.fda-coordination .fda-timeline__stage:last-child {
+  padding-bottom: 0;
+  border-left-color: transparent;
+}
+
+.fda-coordination .fda-timeline__stage::before {
+  content: "";
+  position: absolute;
+  top: 0.45rem;
+  left: -0.3rem;
+  box-sizing: border-box;
+  width: 0.55rem;
+  height: 0.55rem;
+  border: 1.5px solid var(--coord-former);
+  border-radius: 50%;
+  background: #f0eeeb;
+}
+
+.fda-coordination .fda-timeline__stage--current::before {
+  border-color: var(--coord-current);
+  background: var(--coord-current);
+}
+
+.fda-coordination .fda-timeline__year {
+  font-family: "Oswald", sans-serif;
+  color: var(--coord-current);
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.fda-coordination .fda-timeline__people {
+  margin: 0;
+  padding-left: 1rem;
+  list-style: disc;
+}
+
+.fda-coordination .fda-timeline__people li + li {
+  margin-top: 0.85rem;
+}
+
+.fda-coordination .fda-timeline__people strong {
+  display: block;
+  color: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.fda-coordination .fda-timeline__people span {
+  display: block;
+  margin-top: 0.2rem;
+  color: inherit;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+@media (max-width: 640px) {
+  .fda-coordination .fda-timeline__stage {
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
+    padding-left: 1.25rem;
+  }
+}

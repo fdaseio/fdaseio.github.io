@@ -39,3 +39,6 @@ vignettes/*.pdf
 .Renviron
 
 /.quarto/
+
+# Propuestas locales para revisión antes de publicar
+/output/previews/
