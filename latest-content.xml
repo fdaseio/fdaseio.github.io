@@ -39,7 +39,7 @@
   <category>SEIO</category>
   <guid>https://fdaseio.github.io/eventos/posts/2026/SEIO_2026.html</guid>
   <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
-  <media:content url="https://fdaseio.github.io/eventos/posts/2026/images/santiago.png" medium="image" type="image/png" height="68" width="144"/>
+  <media:content url="https://fdaseio.github.io/eventos/posts/2026/images/santiago.webp" medium="image" type="image/webp"/>
 </item>
 <item>
   <title>Workshop on Functional, NonParametric and Spatio-Temporal Statistics</title>
@@ -63,7 +63,7 @@
   <category>Joint Workshop</category>
   <guid>https://fdaseio.github.io/eventos/posts/2026/FNPSTS_2026.html</guid>
   <pubDate>Tue, 14 Jul 2026 00:00:00 GMT</pubDate>
-  <media:content url="https://fdaseio.github.io/eventos/posts/2026/images/fnpsts-grupo.png" medium="image" type="image/png" height="108" width="144"/>
+  <media:content url="https://fdaseio.github.io/eventos/posts/2026/images/fnpsts-grupo.webp" medium="image" type="image/webp"/>
 </item>
 <item>
   <title>IV International Workshop on Advances in Functional Data Analysis</title>
@@ -86,7 +86,7 @@
   <category>Workshop</category>
   <guid>https://fdaseio.github.io/eventos/posts/2025/IVIWAFDA.html</guid>
   <pubDate>Thu, 25 Sep 2025 00:00:00 GMT</pubDate>
-  <media:content url="https://fdaseio.github.io/eventos/posts/2025/images/iviwafda-grupo.png" medium="image" type="image/png" height="81" width="144"/>
+  <media:content url="https://fdaseio.github.io/eventos/posts/2025/images/iviwafda-grupo.webp" medium="image" type="image/webp"/>
 </item>
 <item>
   <title>Congreso SEIO Lleida 2025</title>
@@ -108,7 +108,7 @@
   <category>SEIO</category>
   <guid>https://fdaseio.github.io/eventos/posts/2025/SEIO_2025.html</guid>
   <pubDate>Tue, 10 Jun 2025 00:00:00 GMT</pubDate>
-  <media:content url="https://fdaseio.github.io/eventos/posts/2025/images/lleida.jpg" medium="image" type="image/jpeg" height="68" width="144"/>
+  <media:content url="https://fdaseio.github.io/eventos/posts/2025/images/lleida.webp" medium="image" type="image/webp"/>
 </item>
 <item>
   <title>II Joint Workshop of Functional Data Analysis and Non Parametric Statistics</title>
@@ -138,7 +138,7 @@
   <category>Joint Workshop</category>
   <guid>https://fdaseio.github.io/eventos/posts/2024/IIJWFDANP.html</guid>
   <pubDate>Tue, 10 Sep 2024 00:00:00 GMT</pubDate>
-  <media:content url="https://fdaseio.github.io/eventos/posts/2024/images/lacristalera.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://fdaseio.github.io/eventos/posts/2024/images/lacristalera.webp" medium="image" type="image/webp"/>
 </item>
 <item>
   <title>I Joint Workshop of Functional Data Analysis and Non Parametric Statistics</title>
@@ -168,7 +168,7 @@
   <category>Joint Workshop</category>
   <guid>https://fdaseio.github.io/eventos/posts/2023/IJWFDANP.html</guid>
   <pubDate>Tue, 06 Jun 2023 00:00:00 GMT</pubDate>
-  <media:content url="https://fdaseio.github.io/eventos/posts/2023/images/fotogrupo.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://fdaseio.github.io/eventos/posts/2023/images/fotogrupo.webp" medium="image" type="image/webp"/>
 </item>
 <item>
   <title>III International Workshop on Advances in Functional Data Analysis</title>
@@ -186,7 +186,7 @@
   <category>Workshop</category>
   <guid>https://fdaseio.github.io/eventos/posts/2019/IIIWFDA.html</guid>
   <pubDate>Sat, 15 Jun 2019 00:00:00 GMT</pubDate>
-  <media:content url="https://fdaseio.github.io/eventos/posts/2019/images/castro.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://fdaseio.github.io/eventos/posts/2019/images/castro.webp" medium="image" type="image/webp"/>
 </item>
 <item>
   <title>II International Workshop on Advances in Functional Data Analysis</title>
@@ -264,7 +264,7 @@
   <category>Meeting</category>
   <guid>https://fdaseio.github.io/eventos/posts/2014/reunionGT_2014.html</guid>
   <pubDate>Tue, 17 Jun 2014 00:00:00 GMT</pubDate>
-  <media:content url="https://fdaseio.github.io/eventos/posts/2014/images/chiclana.jpg" medium="image" type="image/jpeg" height="81" width="144"/>
+  <media:content url="https://fdaseio.github.io/eventos/posts/2014/images/chiclana.webp" medium="image" type="image/webp"/>
 </item>
 <item>
   <title>I Reunión de Trabajo del Grupo Análisis de Datos Funcionales</title>
@@ -290,7 +290,7 @@
   <category>Meeting</category>
   <guid>https://fdaseio.github.io/eventos/posts/2011/reunionGT_2011.html</guid>
   <pubDate>Wed, 15 Jun 2011 00:00:00 GMT</pubDate>
-  <media:content url="https://fdaseio.github.io/eventos/posts/2011/images/reunion2011.png" medium="image" type="image/png" height="198" width="144"/>
+  <media:content url="https://fdaseio.github.io/eventos/posts/2011/images/reunion2011.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

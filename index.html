@@ -27,6 +27,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
 </style>
 
 
@@ -48,8 +49,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-5da1e512b4a5ec4efa629e8c1ce2d1a4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<script src="site_libs/quarto-contrib/iconify-2.1.0/iconify-icon.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-74de17838f6a7b9efb88e6bf2e704604.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -79,11 +79,14 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="rwds.css">
 <meta property="og:title" content="Grupo de Trabajo de Análisis de Datos Funcionales de la SEIO">
 <meta property="og:description" content="Grupo de Trabajo de Análisis de Datos Funcionales de la Sociedad Española de Estadística e Investigación Operativa (SEIO).">
-<meta property="og:image" content="https://fdaseio.github.io/images/rwds-logo-150px.png">
+<meta property="og:image" content="https://fdaseio.github.io/images/fda-logo-150px.png">
 <meta property="og:site_name" content="Grupo de Trabajo de Datos Funcionales de la SEIO">
+<meta property="og:image:height" content="150">
+<meta property="og:image:width" content="259">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-content">Skip to main content</a>
@@ -94,8 +97,8 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    <img src="./images/fda-logo-150px.png" alt="Grupo de Trabajo de Datos Funcionales de la SEIO" class="navbar-logo light-content">
-    <img src="./images/fda-logo-150px.png" alt="Grupo de Trabajo de Datos Funcionales de la SEIO" class="navbar-logo dark-content">
+    <img src="./images/fda-logo-150px.png" alt="Grupo de Trabajo de Datos Funcionales de la SEIO" class="navbar-logo light-content" loading="eager" decoding="async">
+    <img src="./images/fda-logo-150px.png" alt="Grupo de Trabajo de Datos Funcionales de la SEIO" class="navbar-logo dark-content" loading="eager" decoding="async">
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
@@ -126,10 +129,6 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./eventos/index.html"> 
 <span class="menu-text">Eventos</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./miembros/index.html"> 
-<span class="menu-text">Miembros</span></a>
-  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -149,16 +148,16 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="content-container">
 <div class="top-story purple-background">
-<p><a href="./case-studies/posts/2024/11/22/development-plan-2.qmd"></a></p><a href="./case-studies/posts/2024/11/22/development-plan-2.qmd">
+<p><a href="./about.html"></a></p><a href="./about.html">
 <div class="grid">
 <section id="grupo-de-trabajo-de-análisis-de-datos-funcionales-de-la-sociedad-española-de-estadística-e-investigación-operativa" class="g-col-12 g-col-lg-4 top-story-text">
 <h2>Grupo de Trabajo de Análisis de Datos Funcionales de la Sociedad Española de Estadística e Investigación Operativa</h2>
 </section>
 <div class="g-col-12 g-col-lg-8 top-story-img">
-<p><img src="images/fda.jpg" class="img-fluid"></p>
+<p><img src="images/fda.jpg" class="img-fluid" loading="eager" fetchpriority="high" decoding="async"></p>
 </div>
 </div>
-</a><p><a href="./case-studies/posts/2024/11/22/development-plan-2.qmd"></a></p>
+</a><p><a href="./about.html"></a></p>
 </div>
 </div>
 <div class="header-text">
@@ -177,7 +176,7 @@ ul.task-list li input[type="checkbox"] {
 <h3>Con el soporte de</h3>
 <div class="quarto-figure quarto-figure-left">
 <figure class="figure">
-<p><a href="https://www.seio.es/"><img src="images/seio.png" class="img-fluid quarto-figure quarto-figure-left figure-img"></a></p>
+<p><a href="https://www.seio.es/"><img src="images/seio.png" class="img-fluid quarto-figure quarto-figure-left figure-img" loading="lazy" decoding="async"></a></p>
 </figure>
 </div>
 </section>
@@ -691,7 +690,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
     <li class="nav-item">
     <a class="nav-link" href="https://www.researchgate.net/lab/FDA-working-group-Spanish-Society-of-Stat-and-OR-SEIO-Paula-Navarro-Esteban">
-<p><iconify-icon role="img" inline="" icon="fa6-brands:researchgate" aria-label="Icon researchgate from fa6-brands Iconify.design set." title="Icon researchgate from fa6-brands Iconify.design set."></iconify-icon></p>
+<p>ResearchGate</p>
 </a>
   </li>  
 </ul>

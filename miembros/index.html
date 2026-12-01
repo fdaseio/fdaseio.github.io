@@ -26,6 +26,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
 </style>
 
 
@@ -49,8 +50,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-5da1e512b4a5ec4efa629e8c1ce2d1a4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<script src="../site_libs/quarto-contrib/iconify-2.1.0/iconify-icon.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-74de17838f6a7b9efb88e6bf2e704604.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -102,36 +102,8 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
-
+<link rel="stylesheet" href="../fonts.css">
 <link rel="stylesheet" href="../rwds.css">
 <link rel="stylesheet" href="members.css">
 <meta property="og:title" content="Miembros del Grupo | FDA-SEIO">
@@ -147,8 +119,8 @@ window.Quarto = {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
-    <img src="../images/fda-logo-150px.png" alt="Grupo de Trabajo de Datos Funcionales de la SEIO" class="navbar-logo light-content">
-    <img src="../images/fda-logo-150px.png" alt="Grupo de Trabajo de Datos Funcionales de la SEIO" class="navbar-logo dark-content">
+    <img src="../images/fda-logo-150px.png" alt="Grupo de Trabajo de Datos Funcionales de la SEIO" class="navbar-logo light-content" loading="eager" decoding="async">
+    <img src="../images/fda-logo-150px.png" alt="Grupo de Trabajo de Datos Funcionales de la SEIO" class="navbar-logo dark-content" loading="eager" decoding="async">
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
@@ -178,10 +150,6 @@ window.Quarto = {
   <li class="nav-item">
     <a class="nav-link" href="../eventos/index.html"> 
 <span class="menu-text">Eventos</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link active" href="../miembros/index.html" aria-current="page"> 
-<span class="menu-text">Miembros</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -226,11 +194,11 @@ window.Quarto = {
 
 <div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
 <div class="list grid quarto-listing-cols-5">
-<div class="g-col-1" data-index="0" data-categories="VW5pdmVyc2lkYWQlMjBkZSUyME0lQzMlQTFsYWdh" data-listing-file-modified-sort="1796140360596" data-listing-reading-time-sort="1" data-listing-word-count-sort="12">
+<div class="g-col-1" data-index="0" data-categories="VW5pdmVyc2lkYWQlMjBkZSUyME0lQzMlQTFsYWdh" data-listing-file-modified-sort="1796141824116" data-listing-reading-time-sort="1" data-listing-word-count-sort="12">
 <a href="../miembros/posts/antonio_elias/antonio_elias.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="../miembros/posts/antonio_elias/antonio_elias.jpg" class="thumbnail-image card-img" style="height: 150px;">
+<img loading="lazy" src="../miembros/posts/antonio_elias/antonio_elias.jpg" class="thumbnail-image card-img" style="height: 150px;" decoding="async">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -244,11 +212,11 @@ Antonio Elías
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="SUJpZGF0" data-listing-file-modified-sort="1796140360596" data-listing-reading-time-sort="1" data-listing-word-count-sort="1">
+<div class="g-col-1" data-index="1" data-categories="SUJpZGF0" data-listing-file-modified-sort="1796141824116" data-listing-reading-time-sort="1" data-listing-word-count-sort="1">
 <a href="../miembros/posts/belen_pulido/belen_pulido.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="../miembros/posts/belen_pulido/belen_pulido.jpg" class="thumbnail-image card-img" style="height: 150px;">
+<img loading="lazy" src="../miembros/posts/belen_pulido/belen_pulido.jpg" class="thumbnail-image card-img" style="height: 150px;" decoding="async">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -262,11 +230,11 @@ Belén Pulido
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="VW5pdmVyc2lkYWQlMjBkZSUyMEdvdHRpZ2Vu" data-listing-file-modified-sort="1796140360596" data-listing-reading-time-sort="1" data-listing-word-count-sort="1">
+<div class="g-col-1" data-index="2" data-categories="VW5pdmVyc2lkYWQlMjBkZSUyMEdvdHRpZ2Vu" data-listing-file-modified-sort="1796141824116" data-listing-reading-time-sort="1" data-listing-word-count-sort="1">
 <a href="../miembros/posts/luis_rodriguez/luis_alberto_rodriguez.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="../miembros/posts/luis_rodriguez/luis_alberto_rodriguez.jpg" class="thumbnail-image card-img" style="height: 150px;">
+<img loading="lazy" src="../miembros/posts/luis_rodriguez/luis_alberto_rodriguez.jpg" class="thumbnail-image card-img" style="height: 150px;" decoding="async">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -775,7 +743,7 @@ Luis Alberto Rodríguez
   </li>  
     <li class="nav-item">
     <a class="nav-link" href="https://www.researchgate.net/lab/FDA-working-group-Spanish-Society-of-Stat-and-OR-SEIO-Paula-Navarro-Esteban">
-<p><iconify-icon role="img" inline="" icon="fa6-brands:researchgate" aria-label="Icon researchgate from fa6-brands Iconify.design set." title="Icon researchgate from fa6-brands Iconify.design set."></iconify-icon></p>
+<p>ResearchGate</p>
 </a>
   </li>  
 </ul>
