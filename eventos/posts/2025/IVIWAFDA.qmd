@@ -1,0 +1,17 @@
+---
+title: "IV International Workshop on Advances in Functional Data Analysis"
+description: "Madrid, 25 y 26 de septiembre de 2025."
+categories:
+  - Workshop
+date: 2025-09-25
+toc: true
+image: images/iviwafda-grupo.png
+image-alt: "Foto de grupo de participantes en el IV IWAFDA en la Universidad Carlos III de Madrid."
+comments: false
+---
+
+El **IV International Workshop on Advances in Functional Data Analysis (IV IWAFDA)** se celebró en **Madrid los días 25 y 26 de septiembre de 2025**, organizado por el Grupo de Trabajo de Análisis de Datos Funcionales de la SEIO.
+
+## Enlace a la página web
+
+[Web oficial del IV IWAFDA](https://sites.google.com/view/iviwafdaseio)
