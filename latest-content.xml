@@ -16,8 +16,31 @@
 <height>83</height>
 <width>144</width>
 </image>
-<generator>quarto-1.6.40</generator>
-<lastBuildDate>Tue, 10 Jun 2025 00:00:00 GMT</lastBuildDate>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Thu, 25 Sep 2025 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>IV International Workshop on Advances in Functional Data Analysis</title>
+  <link>https://fdaseio.github.io/eventos/posts/2025/IVIWAFDA.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>El <strong>IV International Workshop on Advances in Functional Data Analysis (IV IWAFDA)</strong> se celebró en <strong>Madrid los días 25 y 26 de septiembre de 2025</strong>, organizado por el Grupo de Trabajo de Análisis de Datos Funcionales de la SEIO.</p>
+<section id="enlace-a-la-página-web" class="level2">
+<h2 class="anchored" data-anchor-id="enlace-a-la-página-web">Enlace a la página web</h2>
+<p><a href="https://sites.google.com/view/iviwafdaseio">Web oficial del IV IWAFDA</a></p>
+
+
+</section>
+
+ ]]></description>
+  <category>Workshop</category>
+  <guid>https://fdaseio.github.io/eventos/posts/2025/IVIWAFDA.html</guid>
+  <pubDate>Thu, 25 Sep 2025 00:00:00 GMT</pubDate>
+  <media:content url="https://fdaseio.github.io/eventos/posts/2025/images/iviwafda-grupo.png" medium="image" type="image/png" height="81" width="144"/>
+</item>
 <item>
   <title>Congreso SEIO Lleida 2025</title>
   <link>https://fdaseio.github.io/eventos/posts/2025/SEIO_2025.html</link>
@@ -38,7 +61,7 @@
   <category>SEIO</category>
   <guid>https://fdaseio.github.io/eventos/posts/2025/SEIO_2025.html</guid>
   <pubDate>Tue, 10 Jun 2025 00:00:00 GMT</pubDate>
-  <media:content url="https://fdaseio.github.io/eventos/posts/2025/images/lleida.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://fdaseio.github.io/eventos/posts/2025/images/lleida.jpg" medium="image" type="image/jpeg" height="68" width="144"/>
 </item>
 <item>
   <title>II Joint Workshop of Functional Data Analysis and Non Parametric Statistics</title>
@@ -194,7 +217,7 @@
   <category>Meeting</category>
   <guid>https://fdaseio.github.io/eventos/posts/2014/reunionGT_2014.html</guid>
   <pubDate>Tue, 17 Jun 2014 00:00:00 GMT</pubDate>
-  <media:content url="https://fdaseio.github.io/eventos/posts/2014/images/chiclana.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://fdaseio.github.io/eventos/posts/2014/images/chiclana.jpg" medium="image" type="image/jpeg" height="81" width="144"/>
 </item>
 <item>
   <title>I Reunión de Trabajo del Grupo Análisis de Datos Funcionales</title>
