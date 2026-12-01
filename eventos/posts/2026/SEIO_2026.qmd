@@ -1,0 +1,17 @@
+---
+title: "Congreso SEIO Santiago de Compostela 2026"
+description: "Santiago de Compostela, del 2 al 5 de septiembre de 2026."
+categories:
+  - SEIO
+date: 2026-09-02
+toc: true
+image: images/santiago.png
+image-alt: "Claustro en Santiago de Compostela, imagen del Congreso SEIO 2026."
+comments: false
+---
+
+El **XLII Congreso Nacional de Estadística, Investigación Operativa y Ciencia de Datos (SEIO 2026)** se celebra del **2 al 5 de septiembre de 2026** en **Santiago de Compostela**.
+
+## Enlace a la página web
+
+[Web oficial del Congreso SEIO 2026](https://seio2026.com/es/)

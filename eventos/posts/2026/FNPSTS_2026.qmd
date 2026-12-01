@@ -1,0 +1,19 @@
+---
+title: "Workshop on Functional, NonParametric and Spatio-Temporal Statistics"
+description: "Santiago de Compostela, del 14 al 17 de julio de 2026. En honor de Wenceslao González Manteiga."
+categories:
+  - Joint Workshop
+date: 2026-07-14
+toc: true
+image: images/fnpsts-grupo.png
+image-alt: "Foto de grupo para el Workshop on Functional, NonParametric and Spatio-Temporal Statistics."
+comments: false
+---
+
+El **Workshop on Functional, NonParametric and Spatio-Temporal Statistics**, en honor de **Wenceslao González Manteiga**, se celebra del **14 al 17 de julio de 2026** en **Santiago de Compostela**.
+
+Organizado por los grupos de trabajo de Análisis de Datos Funcionales, Estadística No Paramétrica y Estadística Espacio-Temporal de la SEIO y el Departamento de Estadística, Análisis Matemático y Optimización de la Universidade de Santiago de Compostela.
+
+## Enlace a la página web
+
+[Web oficial del workshop](https://sites.google.com/view/fnpsts/)
