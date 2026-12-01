@@ -5,7 +5,7 @@ categories:
   - Joint Workshop
 date: 06/06/2023
 toc: true
-image: images/fotogrupo.jpg
+image: images/fotogrupo.webp
 comments: false
 ---
 

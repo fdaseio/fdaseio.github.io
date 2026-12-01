@@ -5,6 +5,6 @@ categories:
   - Workshop
 date: 06/15/2019
 toc: true
-image: images/castro.jpg
+image: images/castro.webp
 comments: false
 ---

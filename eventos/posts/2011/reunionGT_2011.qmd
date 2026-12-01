@@ -5,7 +5,7 @@ categories:
   - Meeting
 date: 06/15/2011
 toc: false
-image: images/reunion2011.png
+image: images/reunion2011.webp
 comments: false
 ---
 

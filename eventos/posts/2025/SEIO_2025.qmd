@@ -5,7 +5,7 @@ categories:
   - SEIO
 date: 06/10/2025
 toc: true
-image: images/lleida.jpg
+image: images/lleida.webp
 comments: false
 ---
 

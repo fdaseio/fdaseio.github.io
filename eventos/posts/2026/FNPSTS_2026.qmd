@@ -5,7 +5,7 @@ categories:
   - Joint Workshop
 date: 2026-07-14
 toc: true
-image: images/fnpsts-grupo.png
+image: images/fnpsts-grupo.webp
 image-alt: "Foto de grupo para el Workshop on Functional, NonParametric and Spatio-Temporal Statistics."
 comments: false
 ---

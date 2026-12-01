@@ -20,6 +20,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
 </style>
 
 
@@ -42,7 +43,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
-<script src="../site_libs/quarto-contrib/iconify-2.1.0/iconify-icon.min.js"></script>
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -92,9 +92,8 @@ ul.task-list li input[type="checkbox"] {
   })
   </script>
 
-  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
 
+<link rel="stylesheet" href="../fonts.css">
 <link rel="stylesheet" href="../rwds.css">
 <link rel="stylesheet" href="members.css">
 <meta property="og:title" content="Miembros del Grupo | FDA-SEIO">
@@ -110,7 +109,7 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
-    <img src="../images/fda-logo-150px.png" alt="Grupo de Trabajo de Datos Funcionales de la SEIO" class="navbar-logo">
+    <img src="../images/fda-logo-150px.png" alt="Grupo de Trabajo de Datos Funcionales de la SEIO" class="navbar-logo" loading="eager" decoding="async">
     </a>
   </div>
             <div id="quarto-search" class="" title="false"></div>
@@ -141,10 +140,6 @@ ul.task-list li input[type="checkbox"] {
   <li class="nav-item">
     <a class="nav-link" href="../eventos/index.html" rel="" target="">
  <span class="menu-text">Eventos</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link active" href="../miembros/index.html" rel="" target="" aria-current="page">
- <span class="menu-text">Miembros</span></a>
   </li>  
 </ul>
             <div class="quarto-navbar-tools">
@@ -186,11 +181,11 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
 <div class="list grid quarto-listing-cols-5">
-<div class="g-col-1" data-index="0" data-categories="Universidad de Málaga" data-listing-file-modified-sort="1739105501098" data-listing-reading-time-sort="1">
+<div class="g-col-1" data-index="0" data-categories="Universidad de Málaga" data-listing-file-modified-sort="1796136969639" data-listing-reading-time-sort="1">
 <a href="../miembros/posts/antonio_elias/antonio_elias.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img src="../miembros/posts/antonio_elias/antonio_elias.jpg" class="thumbnail-image card-img" style="height: 150px;">
+<img src="../miembros/posts/antonio_elias/antonio_elias.jpg" class="thumbnail-image card-img" style="height: 150px;" loading="lazy" decoding="async">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -205,11 +200,11 @@ Universidad de Málaga
 </div>
 </a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="IBidat" data-listing-file-modified-sort="1739105454814" data-listing-reading-time-sort="1">
+<div class="g-col-1" data-index="1" data-categories="IBidat" data-listing-file-modified-sort="1796136969642" data-listing-reading-time-sort="1">
 <a href="../miembros/posts/belen_pulido/belen_pulido.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img src="../miembros/posts/belen_pulido/belen_pulido.jpg" class="thumbnail-image card-img" style="height: 150px;">
+<img src="../miembros/posts/belen_pulido/belen_pulido.jpg" class="thumbnail-image card-img" style="height: 150px;" loading="lazy" decoding="async">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -224,11 +219,11 @@ IBidat
 </div>
 </a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="Universidad de Gottigen" data-listing-file-modified-sort="1739105519079" data-listing-reading-time-sort="1">
+<div class="g-col-1" data-index="2" data-categories="Universidad de Gottigen" data-listing-file-modified-sort="1796136969642" data-listing-reading-time-sort="1">
 <a href="../miembros/posts/luis_rodriguez/luis_alberto_rodriguez.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img src="../miembros/posts/luis_rodriguez/luis_alberto_rodriguez.jpg" class="thumbnail-image card-img" style="height: 150px;">
+<img src="../miembros/posts/luis_rodriguez/luis_alberto_rodriguez.jpg" class="thumbnail-image card-img" style="height: 150px;" loading="lazy" decoding="async">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -494,7 +489,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     </a>
   </li>  
     <li class="nav-item">
-    <a class="nav-link" href="https://www.researchgate.net/lab/FDA-working-group-Spanish-Society-of-Stat-and-OR-SEIO-Paula-Navarro-Esteban"><iconify-icon role="img" inline="" icon="fa6-brands:researchgate" aria-label="Icon researchgate from fa6-brands Iconify.design set." title="Icon researchgate from fa6-brands Iconify.design set."></iconify-icon></a>
+    <a class="nav-link" href="https://www.researchgate.net/lab/FDA-working-group-Spanish-Society-of-Stat-and-OR-SEIO-Paula-Navarro-Esteban">ResearchGate</a>
   </li>  
 </ul>
     </div>

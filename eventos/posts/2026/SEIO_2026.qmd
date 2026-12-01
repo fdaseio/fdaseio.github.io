@@ -5,7 +5,7 @@ categories:
   - SEIO
 date: 2026-09-02
 toc: true
-image: images/santiago.png
+image: images/santiago.webp
 image-alt: "Claustro en Santiago de Compostela, imagen del Congreso SEIO 2026."
 comments: false
 ---

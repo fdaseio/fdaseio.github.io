@@ -5,7 +5,7 @@ categories:
   - Meeting
 date: 06/17/2014
 toc: false
-image: images/chiclana.jpg
+image: images/chiclana.webp
 comments: false
 ---
 

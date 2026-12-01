@@ -5,7 +5,7 @@ categories:
   - Joint Workshop
 date: 09/10/2024
 toc: true
-image: images/lacristalera.jpg
+image: images/lacristalera.webp
 comments: false
 ---
 

@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  post-render:
+    - python scripts/optimize-html.py
   
   preview: 
     browser: true
@@ -15,6 +17,7 @@ project:
   resources:
   - "files/**"
   - "etc/**"
+  - "fonts/**"
 
 website:
   title: "Grupo de Trabajo de Datos Funcionales de la SEIO"
@@ -40,8 +43,9 @@ website:
           href: contact.qmd
       - text: "Eventos" 
         href: eventos/index.qmd
-      - text: "Miembros"
-        href: miembros/index.qmd
+      # Descomentar estas dos líneas para recuperar la pestaña Miembros.
+      # - text: "Miembros"
+      #   href: miembros/index.qmd
 
   page-navigation: true
 
@@ -53,14 +57,15 @@ website:
       - href: https://github.com/fdaseio/fdaseio.github.io
         icon: github
       - href: https://www.researchgate.net/lab/FDA-working-group-Spanish-Society-of-Stat-and-OR-SEIO-Paula-Navarro-Esteban
-        text:  "{{< iconify fa6-brands researchgate >}}"
+        text: "ResearchGate"
     right: |
       [Terminos & Condiciones](/ts-and-cs.qmd)
 
 format:
   html:
     theme: [lux, rwds.scss]
-    css: rwds.css
+    css: [fonts.css, rwds.css]
+    html-math-method: plain
     toc: true
     grid:
       sidebar-width: 0px

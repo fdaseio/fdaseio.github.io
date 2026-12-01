@@ -7,20 +7,20 @@ sidebar: false
 search: false
 description: | 
   Grupo de Trabajo de Análisis de Datos Funcionales de la Sociedad Española de Estadística e Investigación Operativa (SEIO).
-image: images/rwds-logo-150px.png
+image: images/fda-logo-150px.png
 toc: false
 ---
 
 ::: {.content-container}
 ::: {.top-story .purple-background}
-<a href="/case-studies/posts/2024/11/22/development-plan-2.qmd">
+<a href="about.qmd">
 
 ::: grid
 ::: {.g-col-12 .g-col-lg-4 .top-story-text}
 ## Grupo de Trabajo de Análisis de Datos Funcionales de la Sociedad Española de Estadística e Investigación Operativa
 :::
 ::: {.g-col-12 .g-col-lg-8 .top-story-img}
-![](images/fda.jpg)
+![](images/fda.jpg){loading="eager" fetchpriority="high"}
 :::
 :::
 

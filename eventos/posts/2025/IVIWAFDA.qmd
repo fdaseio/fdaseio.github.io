@@ -5,7 +5,7 @@ categories:
   - Workshop
 date: 2025-09-25
 toc: true
-image: images/iviwafda-grupo.png
+image: images/iviwafda-grupo.webp
 image-alt: "Foto de grupo de participantes en el IV IWAFDA en la Universidad Carlos III de Madrid."
 comments: false
 ---
