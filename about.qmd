@@ -10,7 +10,9 @@ format:
 ---
 
 ## ¿Qué es el Análisis de Datos Funcionales?
-Es un conjunto de técnicas estadísticas desarrolladas con objeto de resolver problemas reales en los que los datos tratados son curvas que proceden de la observación de una variable aleatoria con valores en un espacio de dimensión infinita. El caso más conocido es el de los procesos estocásticos, cuyas realizaciones son funciones dependientes del tiempo.
+El análisis de datos funcionales es la rama de la estadística que desarrolla y aplica métodos para estudiar observaciones que se modelizan como realizaciones de variables aleatorias que toman valores en espacios funcionales de dimensión infinita. Estas observaciones pueden ser curvas, superficies, imágenes u otras estructuras funcionales más generales, definidas sobre dominios temporales, espaciales o de otra naturaleza.
+
+Su característica esencial es considerar cada objeto funcional como una unidad de análisis, teniendo en cuenta su estructura y la dependencia entre sus valores, aunque en la práctica se observe mediante un conjunto finito de mediciones.
 
 ## Historia del grupo
 La creación del grupo Análisis de Datos Funcionales de la SEIO fue aprobada en el Consejo Ejecutivo de la SEIO que tuvo lugar en Murcia en febrero de 2009 durante la celebración del XXXI Congreso Nacional de Estadística e Investigación Operativa. Dicha formación fue impulsada por la profesora Ana María Aguilera del Pino (Universidad de Granada) y respaldada por:
@@ -21,7 +23,7 @@ La creación del grupo Análisis de Datos Funcionales de la SEIO fue aprobada en
   - Pedro Delicado Useros (Universidad Politécnica de Cataluña)
   - Manuel Escabias Machuca (Universidad de Granada)
   - Manuel Febrero Bande (Universidad de Santiago de Compostela)
-  - Pedro Galeano San Miguel (Universidad Carlos III)
+  - Pedro Galeano San Miguel (Universidad Carlos III de Madrid)
   - Wenceslao González Mantenga (Universidad de Santiago de Compostela)
   - Francisco Antonio Ocaña Lara (Universidad de Granada)
   - Paula Rodríguez Bouzas (Universidad de Granada)
@@ -85,6 +87,7 @@ La creación del grupo Análisis de Datos Funcionales de la SEIO fue aprobada en
 
   - Modelos de regresión lineal funcional
   - Modelos lineales generalizados funcionales
+  - Modelos de regresión semiparamétricos y no paramétricos para datos funcionales
   - Regresión PLS funcional
   - Inferencia y predicción en procesos Hilbertianos autoregresivos
   - Procesos de Poisson con intensidad aleatoria

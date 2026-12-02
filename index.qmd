@@ -1,12 +1,12 @@
 ---
-pagetitle: "Grupo de Trabajo de Análisis de Datos Funcionales de la SEIO"
+pagetitle: "Grupo de Trabajo de Datos Funcionales de la Sociedad de Estadística, Investigación Operativa y Ciencia de Datos"
 page-layout: custom
 section-divs: false
 editor: source
 sidebar: false
 search: false
 description: | 
-  Grupo de Trabajo de Análisis de Datos Funcionales de la Sociedad Española de Estadística e Investigación Operativa (SEIO).
+  Grupo de Trabajo de Datos Funcionales de la Sociedad de Estadística, Investigación Operativa y Ciencia de Datos (SEIO), sociedad científica española.
 image: images/fda-logo-150px.png
 toc: false
 ---
@@ -17,7 +17,7 @@ toc: false
 
 ::: grid
 ::: {.g-col-12 .g-col-lg-4 .top-story-text}
-## Grupo de Trabajo de Análisis de Datos Funcionales de la Sociedad Española de Estadística e Investigación Operativa
+## Grupo de Trabajo de Datos Funcionales de la Sociedad de Estadística, Investigación Operativa y Ciencia de Datos
 :::
 ::: {.g-col-12 .g-col-lg-8 .top-story-img}
 ![](images/fda.jpg){loading="eager" fetchpriority="high"}
@@ -32,10 +32,10 @@ toc: false
 ::: {.header-text} 
 ::: {.content-container}
 ::: {.header-block}
-Bienvenido al grupo de trabajo de Análisis de Datos Functionales. Nuestro objetivo es desarrollar y difundir esta área de la estadística dentro y fuera del territorio nacional. 
+Bienvenido al Grupo de Trabajo de Datos Funcionales de la SEIO. Nuestro objetivo es desarrollar y difundir esta área de la estadística dentro y fuera del territorio nacional.
 Es nuestra prioridad crear una red de investigadores que promueva la transmision de conocimiento, motive la colaboracion y por consiguiente, el desarrollo de nuevos resultados en el area.
 
-La [Sociedad Española de Estadística e Investigación Operativa (SEIO)](https://www.seio.es/) es una organización autónoma que tiene como objetivo el desarrollo, mejora y promoción de los métodos y aplicaciones de la Estadística y de la Investigación Operativa, en su sentido más amplio. 
+La [Sociedad de Estadística, Investigación Operativa y Ciencia de Datos (SEIO)](https://www.seio.es/) es una sociedad científica española de carácter autónomo que tiene como objetivo el desarrollo, mejora y promoción de los métodos y aplicaciones de la Estadística, la Investigación Operativa y la Ciencia de Datos, en su sentido más amplio.
 :::
 :::
 :::
