@@ -71,6 +71,12 @@ La creación del grupo Análisis de Datos Funcionales de la SEIO fue aprobada en
         <li><strong>Pedro Delicado Useros</strong><span>Universitat Politècnica de Catalunya</span></li>
       </ul>
     </li>
+    <li class="fda-timeline__stage">
+      <span class="fda-timeline__year">2009</span>
+      <ul class="fda-timeline__people">
+        <li><strong>Ana M. Aguilera</strong><span>Universidad de Granada</span></li>
+      </ul>
+    </li>
   </ol>
 </section>
 ```
